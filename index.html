@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoClean</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1>EcoClean</h1>
+    <p>Servicio Profesional de Limpieza Residencial y Empresarial</p>
+</header>
+
+<nav>
+    <button class="menu-btn" onclick="mostrarSeccion('inicio')">Inicio</button>
+    <button class="menu-btn" onclick="mostrarSeccion('equipo')">Quiénes Somos</button>
+    <button class="menu-btn" onclick="mostrarSeccion('productos')">Nuestros Productos</button>
+    <button class="menu-btn" onclick="mostrarSeccion('ubicacion')">Ubicación</button>
+</nav>
+
+<section id="inicio" class="contenido activo">
+
+    <div class="caja-bienvenida-azul">
+        <h1>Bienvenidos a EcoClean</h1>
+        <p>Servicio profesional de limpieza residencial y empresarial con estándares de alta calidad.</p>
+    </div>
+
+    <div class="bloque-info-azul">
+        <h2>Nuestro Compromiso</h2>
+        <p>
+            En EcoClean trabajamos con responsabilidad, calidad y profesionalismo.
+            Utilizamos productos certificados y técnicas modernas que garantizan
+            espacios limpios, seguros y saludables. Nuestro compromiso es brindar
+            resultados visibles, excelente atención y precios accesibles para todos nuestros clientes.
+        </p>
+    </div>
+
+    <div class="bloque-info-azul">
+        <h2>Nuestros Servicios</h2>
+        <p>
+            Ofrecemos servicio en local para asesoría personalizada,
+            limpieza a domicilio en casas y oficinas,
+            venta de productos especializados,
+            y pedidos especiales para empresas o eventos.
+            Nos adaptamos a cada necesidad con puntualidad y eficiencia.
+        </p>
+    </div>
+
+    <div class="bloque-info-azul">
+        <h2>Horarios de Atención</h2>
+        <p>
+            Lunes a Viernes: 8:00 a.m. – 7:00 p.m.<br>
+            Sábados: 9:00 a.m. – 5:00 p.m.<br>
+            Domingos: 10:00 a.m. – 2:00 p.m.
+        </p>
+    </div>
+
+</section>
+
+</section>
+
+<section id="equipo" class="contenido">
+    <h2 class="titulo-seccion">¿Quiénes Somos?</h2>
+
+    <p class="descripcion-general">
+        Somos un equipo comprometido con llevar el auténtico sabor de las gorditas
+        michoacanas a nuestra comunidad. Trabajamos con responsabilidad,
+        calidad y pasión por la cocina tradicional mexicana.
+    </p>
+
+    <div class="tarjeta">
+        <h3>Derek Iván Jaramillo Rodríguez</h3>
+        <p>
+            Fundador y coordinador general. Supervisa cada área del negocio
+            y asegura que los productos y el servicio mantengan la mejor calidad.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Alan Zaid Alfaro Izquierdo</h3>
+        <p>
+            Encargado de marketing y promoción. Desarrolla estrategias
+            publicitarias y posiciona el negocio en redes sociales.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Emilio Rujerio Guzmán</h3>
+        <p>
+            Responsable de producción. Garantiza la preparación adecuada
+            y el sabor tradicional en cada gordita.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>José Mauricio Velasco Robles</h3>
+        <p>
+            Encargado de atención al cliente y ventas.
+            Brinda un servicio amable, rápido y eficiente.
+        </p>
+    </div>
+
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="contenido">
+    <h2>Nuestros Productos</h2>
+
+    <table class="tabla-productos">
+        <tr>
+            <th>Producto</th>
+            <th>Ingredientes / Incluye</th>
+            <th>Presentación</th>
+            <th>Precio</th>
+        </tr>
+
+        <tr>
+            <td>Kit Básico</td>
+            <td>Desinfectante multiusos, limpiador de superficies, paños de microfibra y guantes</td>
+            <td>Paquete compacto para uso doméstico</td>
+            <td>$150 MXN</td>
+        </tr>
+
+        <tr>
+            <td>Kit Profesional</td>
+            <td>Desinfectante antibacterial concentrado, removedor de grasa, aromatizante ambiental</td>
+            <td>Caja mediana de mayor capacidad</td>
+            <td>$350 MXN</td>
+        </tr>
+
+        <tr>
+            <td>Kit Empresarial</td>
+            <td>Soluciones industriales certificadas, detergentes especializados y equipo de protección</td>
+            <td>Paquete completo para oficinas o negocios</td>
+            <td>$600 MXN</td>
+        </tr>
+    </table>
+
+    <p>
+        Nuestros productos están elaborados con fórmulas de alta calidad,
+        ofreciendo mayor rendimiento, ingredientes certificados y preparación especializada,
+        lo que justifica su excelente relación calidad-precio.
+    </p>
+</section>
+
+<!-- UBICACIÓN -->
+<section id="ubicacion" class="contenido">
+    <h2>Ubicación</h2>
+
+    <p>
+        Nos ubicamos en:
+        <br><br>
+        Av. Insurgentes Sur #1458, Colonia Del Valle,
+        Alcaldía Benito Juárez, Ciudad de México, C.P. 03100.
+    </p>
+
+    <!-- MAPA -->
+    <div class="mapa-contenedor">
+        <iframe 
+            src="https://www.google.com/maps?q=Av.+Insurgentes+Sur+1458,+Colonia+Del+Valle,+Benito+Juárez,+Ciudad+de+México,+03100&output=embed"
+            width="100%" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <!-- IMAGEN DEL LOCAL -->
+    <div class="imagen-local">
+     <img src="ecoclean.png.png" alt="EcoClean Lavandería">
+    </div>
+
+</section>
+
+<footer class="footer-negro">
+    <strong>EcoClean 2024</strong>
+    <p>© 2024 EcoClean. Todos los derechos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
